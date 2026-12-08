@@ -1,0 +1,4 @@
+torch  # nên cài theo lệnh trên pytorch.org để có bản CUDA
+torchvision
+timm
+open_clip_torch
